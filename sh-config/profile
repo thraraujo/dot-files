@@ -5,7 +5,9 @@ xset r rate 200 30
 # perhaps add another variable and see if I am home or at work
 if [[ $(nmcli device status | grep -i 'wired connection') ]]; then
 setxkbmap -option compose:rctrl
-setxkbmap us
+# setxkbmap us 
+# now I am using wired connection at home, so...
+setxkbmap br
 else
 setxkbmap -option compose:menu
 setxkbmap br
