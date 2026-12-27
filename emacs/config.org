@@ -183,21 +183,21 @@ for a couple of days.
 
 #+begin_src emacs-lisp
 ;; Fonts
-(set-face-attribute 'default nil :font "Fira Code Nerd Font 14")
+(set-face-attribute 'default nil :font "Fira Code Nerd Font 12")
 ;(set-face-attribute 'default nil :font "Hack Nerd Font 14")
 ;(set-face-attribute 'default nil :font "Jet Brains Mono Nerd Font 14")
 ;(set-face-attribute 'default nil :font "Iosevka Nerd Font")
 ;(set-face-attribute 'default nil :font "Inconsolata Nerd Font 12")
 
 ;; Set the fixed pitch face
-(set-face-attribute 'fixed-pitch nil :font "Fira Code Nerd Font 14")
+(set-face-attribute 'fixed-pitch nil :font "Fira Code Nerd Font 12")
 ;(set-face-attribute 'fixed-pitch nil :font "Hack Nerd Font 14")
 ;(set-face-attribute 'fixed-pitch nil :font "Jet Brains Mono Nerd Font 14")
 ;(set-face-attribute 'fixed-pitch nil :font "Iosevka Nerd Font")
 ;(set-face-attribute 'fixed-pitch nil :font "Inconsolata Nerd Font 12")
 
 ;; Set the variable pitch face
-(set-face-attribute 'variable-pitch nil :font "Fira Code Nerd Font 14")
+(set-face-attribute 'variable-pitch nil :font "Fira Code Nerd Font 12")
 ;(set-face-attribute 'variable-pitch nil :font "Hack Nerd Font 14")
 ;(set-face-attribute 'variable-pitch nil :font "Jet Brains Mono Nerd Font 14")
 ;(set-face-attribute 'variable-pitch nil :font "Iosevka Nerd Font")
@@ -567,6 +567,6 @@ Yasnippet and LSP are not compatible.
   (global-set-key (kbd "C-c o") #'crux-open-with)
 
   ;; initial buffer
-(setq initial-buffer-choice "~/Work-repos/wiki/README.org")
+(setq initial-buffer-choice "~/Work-repos/README.org")
 #+end_src
 
